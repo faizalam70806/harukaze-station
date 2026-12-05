@@ -83,6 +83,10 @@ Then open <http://localhost:8000>. An internet connection is needed the first ti
 
 Any recent desktop or mobile browser with WebGL and import maps: Chrome, Edge, Firefox, and Safari 16.4 or newer.
 
+## Like it?
+
+If the little train made you smile, a ⭐ helps other people find it. Ideas, bug reports and screenshots of it running on your device are welcome in [Issues](https://github.com/faizalam70806/harukaze-station/issues).
+
 ## License
 
 [MIT](LICENSE). Use it, remix it, put it on your desk.
